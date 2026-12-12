@@ -2611,3 +2611,35 @@ html {
     top: -4px;
   }
 }
+
+/* ACCESSIBILITY CONTRAST — deepen the palette while retaining the botanical frosted-glass look */
+.hero-panel-main h1 { color: #103b31; }
+.hero-panel-main h1 em { color: #526f56; }
+.hero-tagline { color: #526f56; }
+.hero-location,
+.hero-panel-brand { color: #963f27; }
+.hero-panel-lead { color: #123b32; }
+.hero-panel-clinician { color: #34483d; }
+.hero-panel-clinician strong { color: #103b31; }
+.hero-panel-credentials p { color: #35483d; }
+.hero-why-title { color: #103b31; }
+.hero-values span {
+  color: #244c3c;
+  background: rgba(250, 250, 238, .72);
+  border-color: rgba(25, 67, 51, .34);
+}
+.hero-quick-button {
+  color: #103b31;
+  background: rgba(250, 250, 240, .62);
+  border-color: rgba(16, 59, 49, .58);
+}
+.hero-quick-button-secondary {
+  color: #fffdf4;
+  background: #103f34;
+  border-color: #103f34;
+}
+.hero-panel-divider,
+.hero-why,
+.hero-quick-actions { border-color: rgba(16, 59, 49, .34); }
+.hero-panel-divider { background: rgba(16, 59, 49, .34); }
+.hero-quick-actions { border-top-color: rgba(16, 59, 49, .34); }
