@@ -2643,3 +2643,100 @@ html {
 .hero-quick-actions { border-color: rgba(16, 59, 49, .34); }
 .hero-panel-divider { background: rgba(16, 59, 49, .34); }
 .hero-quick-actions { border-top-color: rgba(16, 59, 49, .34); }
+
+/* FIXED NAVIGATION: keep the frosted menu visible while the page scrolls. */
+.hero .site-nav {
+  position: fixed !important;
+  top: 10px;
+  left: 28px;
+  right: 28px;
+  z-index: 1000;
+}
+.hero .site-nav .nav-inner {
+  position: relative;
+}
+html {
+  scroll-padding-top: 112px;
+}
+@media (max-width: 900px) {
+  .hero .site-nav {
+    top: 8px;
+    left: 14px;
+    right: 14px;
+  }
+  html {
+    scroll-padding-top: 92px;
+  }
+}
+@media (max-width: 680px) {
+  .hero .site-nav {
+    top: 8px;
+    left: 10px;
+    right: 10px;
+  }
+  html {
+    scroll-padding-top: 82px;
+  }
+}
+
+/* MOBILE NAV + HERO LABEL FIX
+   Move the navigation brand closer to the left edge and give the orange
+   location label its own clear line above the hero logo. */
+@media (max-width: 680px) {
+  .hero .nav-inner {
+    padding-left: 5px;
+    padding-right: 10px;
+  }
+  .hero .site-nav .brand {
+    margin-left: 0;
+    padding-left: 0;
+    flex: 0 0 auto;
+  }
+  .hero .site-nav .brand img {
+    display: block;
+    margin-left: 0;
+    object-position: left center;
+  }
+  .hero-panel-top {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    min-height: 0;
+    margin-bottom: 10px;
+    padding-right: 0;
+    gap: 8px;
+  }
+  .hero-panel-top .hero-location {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding-right: 0;
+    line-height: 1.55;
+    overflow-wrap: normal;
+  }
+  .hero-panel-top .hero-panel-logo-large {
+    position: relative;
+    top: auto;
+    right: auto;
+    align-self: flex-end;
+    display: block;
+    width: 112px;
+    max-width: 38%;
+    height: auto;
+    max-height: 68px;
+    margin: 0 0 0 auto;
+  }
+}
+
+
+/* Desktop hero logo: move slightly closer to the right edge without
+   changing the text column or mobile positioning. */
+@media (min-width: 901px) {
+  .hero-panel-top .hero-panel-logo-large {
+    right: -22px;
+  }
+}
